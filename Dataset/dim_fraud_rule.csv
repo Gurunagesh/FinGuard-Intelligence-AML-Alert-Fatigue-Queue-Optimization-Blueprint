@@ -1,0 +1,5 @@
+rule_id,rule_name,rule_category,base_threshold,description
+R17,High Risk + High Amount,Threshold,85,"Risk score > 85 AND amount > 50,000"
+R22,Velocity Breach,Velocity,5,5+ transactions within 3 minutes
+R31,New Device High Amount,Device,20000,"New/unrecognised device AND amount > 20,000"
+R45,Midnight Foreign Location,Geo-Time,0,Transaction between 12AM-4AM AND foreign/unusual location

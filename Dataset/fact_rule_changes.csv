@@ -1,0 +1,9 @@
+change_id,rule_id,old_threshold,new_threshold,changed_at,approved_by,reason
+RC0001,R22,5.0,5.25,2024-03-28,Head-of-Risk,FP rate 87.8% too high; tightening threshold
+RC0002,R22,5.25,5.51,2024-06-28,Risk-Committee,FP rate 89.2% too high; tightening threshold
+RC0003,R22,5.51,5.79,2024-09-28,Risk-Committee,FP rate 88.5% too high; tightening threshold
+RC0004,R22,5.79,6.08,2024-12-28,Head-of-Risk,FP rate 90.1% too high; tightening threshold
+RC0005,R45,0.0,0.0,2024-03-28,Head-of-Risk,"FP rate 81.7% within target band; threshold reviewed, no change"
+RC0006,R45,0.0,0.0,2024-06-28,Compliance-Lead,"FP rate 83.3% within target band; threshold reviewed, no change"
+RC0007,R45,0.0,0.0,2024-09-28,Head-of-Risk,"FP rate 81.8% within target band; threshold reviewed, no change"
+RC0008,R45,0.0,0.0,2024-12-28,Risk-Committee,"FP rate 80.9% within target band; threshold reviewed, no change"
